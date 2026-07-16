@@ -1,11 +1,41 @@
-# Code For "AOE: Exhaustive Out-of-Distribution Detection via Recalibrating Outlier Labels"
+# AOE: Exhaustive Out-of-Distribution Detection via Recalibrating Outlier Labels
 
-## For CIFAR-10
-sh scripts/ood/oe/cifar10_train_oe.sh 
+## Dataset Preparation
 
-## For CIFAR-100
-sh scripts/ood/oe/cifar100_train_oe.sh 
+The experiment is conducted based on the authoritative benchmarks provided by [OpenOOD v1.5](https://github.com/Jingkang50/OpenOOD), which include a variety of ID, Near-OOD, and Far-OOD datasets for comprehensive evaluation:
 
-## For ImageNet-200
+> - ID: CIFAR-10
+>      > Near-OOD: `CIFAR-100`, `TinyImageNet`;<br>
+>      > Far-OOD: `MNIST`, `SVHN`, `Texture`, `Places365`;<br>
+> - ID: CIFAR-100
+>      > Near-OOD: `CIFAR-10`, `TinyImageNet`;<br>
+>      > Far-OOD: `MNIST`, `SVHN`, `Texture`, `Places365`;<br>
+> - ID: ImageNet-200
+>      > Near-OOD: `SSB-hard`, `NINCO`;<br>
+>      > Far-OOD: `iNaturalist`, `Texture`, `OpenImage-O`;<br>
 
-sh scripts/ood/oe/imagnet200_train_oe.sh 
+
+## Preliminaries
+It is run under Ubuntu Linux 18.04 and Python 3.8.19 environment, and requires some packages to be installed.
+* [PyTorch](https://pytorch.org/)
+* [numpy](http://www.numpy.org/)
+
+## Run
+
+### 1. CIFAR-10 Benchmark
+
+```
+sh scripts/ood/oe/cifar10_train_oe.sh
+```
+
+### 2. CIFAR-100 Benchmark
+
+```
+sh scripts/ood/oe/cifar100_train_oe.sh
+```
+
+### 3. ImageNet-200 Benchmark
+
+```
+sh scripts/ood/oe/imagnet200_train_oe.sh
+```
