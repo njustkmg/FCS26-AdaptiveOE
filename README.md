@@ -1,5 +1,9 @@
 # AOE: Exhaustive Out-of-Distribution Detection via Recalibrating Outlier Labels
 
+## Declaration
+
+[Correction to an author name in the references (PDF)](./Declaration.pdf)
+
 ## Dataset Preparation
 
 The experiment is conducted based on the authoritative benchmarks provided by [OpenOOD v1.5](https://github.com/Jingkang50/OpenOOD), which include a variety of ID, Near-OOD, and Far-OOD datasets for comprehensive evaluation:
